@@ -3,7 +3,7 @@
 
 // Importamos la conexion , Express,
 import express from "express";
-import { conx } from "./baseDatos.js";
+import { conx } from "../src/models/baseDatos.js";
 //listar todos los ciudadanos
 export const ciudadano = express.Router();
 

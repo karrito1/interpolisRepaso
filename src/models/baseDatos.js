@@ -4,10 +4,14 @@ import mysql from "mysql2";
 let conx;
 
 try {
-  conx = mysql.createConnection({
+  conx = mysql.createPool({
     host: "localhost",
     user: "root",
     database: "interpolis",
+    port: "3306",
+    waitForConnections: true,
+    connectionLimit: 10,
+    queueLimit: 0,
   });
 
   // Intentar conectarse y manejar errores

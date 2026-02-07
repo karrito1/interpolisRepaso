@@ -41,3 +41,12 @@ vainilla js
 importamos la libreria
 
 ### codificacion del modulo
+
+## implementacion de arquitectura por capas(N-INTER)
+
+CONTROLLER:controlador maneja la logica del servico
+ROUTES se encarga de contruir los endpoints o rutas de la api
+podemos inyectar los middlewares
+MODELS: se encarga la interacion (consultas ) con el sgbd implementa la logica del servico
+MIDDLEWARES: es una capa intermedia entre cliente api "validar token , validar por cors"
+HELPERS:ayudantes de errores
